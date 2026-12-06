@@ -179,15 +179,15 @@ Implemented; see the usage and development sections below.
 
 Run `node scripts/release.mjs patch` (or `minor` / `major`) from a clean,
 up-to-date `main` checkout to bump and push a release tag. The release workflow
-publishes to npm and, for stable tags, uses GitHub's generated release notes and
-Git history to create a GitHub release and update [CHANGELOG.md](CHANGELOG.md)
-on `main`. The changelog includes merged PRs as well as direct commits. Allow
-Actions to write repository contents; if the changelog push races with another
-update to `main`, re-run the failed workflow. Prerelease tags do not update it.
+publishes to npm and uses `git-cliff` (`cliff.toml`) to create or update the
+GitHub release and, for stable tags, regenerate and commit
+[CHANGELOG.md](CHANGELOG.md) on `main`. Do not edit `CHANGELOG.md` by hand;
+allow Actions to write repository contents.
 
-To regenerate locally, fetch all history and tags, authenticate the GitHub CLI,
-and run `node scripts/changelog.mjs`. Add `--release vX.Y.Z` to create a
-missing GitHub release without changing an existing release's notes.
+To preview locally, fetch all history and tags and run
+`npx -y git-cliff --config cliff.toml --ignore-tags "-"`. Add
+`--unreleased --tag vX.Y.Z --strip header` to preview notes for an upcoming
+tag.
 ## Check out my other Pi extensions
 
 - [![pi-cache-graph](https://img.shields.io/badge/📊_pi--cache--graph-orange?style=flat-square)](https://github.com/championswimmer/pi-cache-graph) — Real-time prompt cache hit rates and token metrics.

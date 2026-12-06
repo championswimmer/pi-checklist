@@ -141,8 +141,8 @@ Display and feature settings are managed by `pi-extension-settings-tui` and pers
 
 ### Release changelog
 
-Stable version tags trigger the `changelog` job in `.github/workflows/release.yml`.
-`scripts/changelog.mjs` uses authenticated GitHub-generated PR notes and Git
-commit ranges to regenerate `CHANGELOG.md`; `--release vX.Y.Z` also creates a
-missing GitHub release. The job pushes only a changelog commit to `main` and
-must be re-run if a concurrent push prevents its non-forced push.
+Semver tags trigger the `release` job (`needs: publish`) in `.github/workflows/release.yml`.
+It uses `git-cliff` (`cliff.toml`) to generate release notes and create or
+update the GitHub release, and for stable releases regenerates `CHANGELOG.md`
+and commits it to `main` (`docs: update changelog [skip ci]`). Do not edit
+`CHANGELOG.md` by hand.
