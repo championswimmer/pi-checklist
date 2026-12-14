@@ -1,0 +1,64 @@
+## [4.2.1]
+
+- [Compare v4.2.0...v4.2.1](https://github.com/championswimmer/pi-checklist/compare/v4.2.0...v4.2.1)
+
+## [4.2.0]
+
+- [Compare v4.1.0...v4.2.0](https://github.com/championswimmer/pi-checklist/compare/v4.1.0...v4.2.0)
+
+## [4.1.0]
+
+- [#8](https://github.com/championswimmer/pi-checklist/pull/8) Restore the inline Checklist settings preview
+
+## [4.0.0]
+
+- [#7](https://github.com/championswimmer/pi-checklist/pull/7) Migrate Checklist to shared settings for v4.0.0
+
+## [3.3.0]
+
+- [#5](https://github.com/championswimmer/pi-checklist/pull/5) Allow independent checklist widget and footer settings
+- [#6](https://github.com/championswimmer/pi-checklist/pull/6) Clean up completed plans
+
+## [3.2.0]
+
+- [#4](https://github.com/championswimmer/pi-checklist/pull/4) Add colored pi-footer checklist status
+
+## [3.1.0]
+
+- [Compare v3.0.0...v3.1.0](https://github.com/championswimmer/pi-checklist/compare/v3.0.0...v3.1.0)
+
+## [3.0.0]
+
+- [#3](https://github.com/championswimmer/pi-checklist/pull/3) fix: show demo subtasks in settings preview
+
+## [2.3.0]
+
+- [Compare v2.2.0...v2.3.0](https://github.com/championswimmer/pi-checklist/compare/v2.2.0...v2.3.0)
+
+## [2.2.0]
+
+- [#2](https://github.com/championswimmer/pi-checklist/pull/2) Widget: ↳ marker for subtask-bearing tasks instead of subtask rows
+
+## [2.1.0]
+
+- [#1](https://github.com/championswimmer/pi-checklist/pull/1) Subtasks preview (max 3 per task, S1–S6 lifecycle)
+
+## [2.0.0]
+
+- [Compare v1.0.0...v2.0.0](https://github.com/championswimmer/pi-checklist/compare/v1.0.0...v2.0.0)
+
+## [1.0.0]
+
+- [Compare v0.3.0...v1.0.0](https://github.com/championswimmer/pi-checklist/compare/v0.3.0...v1.0.0)
+
+## [0.3.0]
+
+- [Compare v0.1.1...v0.3.0](https://github.com/championswimmer/pi-checklist/compare/v0.1.1...v0.3.0)
+
+## [0.1.1]
+
+- [Compare v0.1.0...v0.1.1](https://github.com/championswimmer/pi-checklist/compare/v0.1.0...v0.1.1)
+
+## [0.1.0]
+
+- [Compare v0.1.0](https://github.com/championswimmer/pi-checklist/commits/v0.1.0)
