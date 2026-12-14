@@ -16,13 +16,17 @@
   "files": [
     "dist",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "CHANGELOG.txt"
   ],
   "scripts": {
     "build": "npm run clean && tsc -p tsconfig.json && node --input-type=module -e \"import { readdirSync, unlinkSync } from 'node:fs'; for (const f of readdirSync('dist')) if (f.endsWith('.d.ts') && f !== 'index.d.ts') unlinkSync('dist/' + f);\"",
     "test": "npm run build && node --test tests/*.test.mjs",
     "clean": "rm -rf dist",
-    "prepublishOnly": "npm run build"
+    "prepublishOnly": "npm run build",
+    "changelog:generate": "node scripts/generate-changelog.mjs --history-only",
+    "changelog:check": "node scripts/generate-changelog.mjs --history-only --check",
+    "version": "node scripts/generate-changelog.mjs && git add CHANGELOG.txt"
   },
   "keywords": [
     "pi-package"
@@ -31,7 +35,8 @@
     "extensions": [
       "./dist/index.js"
     ],
-    "image": "https://raw.githubusercontent.com/championswimmer/pi-checklist/main/assets/banner.png"
+    "image": "https://raw.githubusercontent.com/championswimmer/pi-checklist/main/assets/banner.png",
+    "changelogPath": "./CHANGELOG.txt"
   },
   "dependencies": {
     "pi-extension-settings-tui": "^0.7.0"
