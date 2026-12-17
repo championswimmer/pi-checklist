@@ -384,7 +384,7 @@ export default function (pi: ExtensionAPI) {
       // Live task-meta state (same per-turn re-evaluation): only mentioned
       // when enabled, so the default prompt stays unchanged.
       (getMetaEnabled()
-        ? " Tasks and subtasks can carry a small meta object of key/value facts (string, number or boolean values): pass meta on checklist_create, merge new keys with meta on checklist_update (listed keys are set, others stay), and set a key to null to delete it."
+        ? ' Tasks and subtasks can carry a small meta object of key/value facts (string, number or boolean values), e.g. { "agent": "impl-auth", "plan": "plans/auth.md" }: pass meta on checklist_create, merge new keys with meta on checklist_update (listed keys are set, others stay), and set a key to null to delete it.'
         : "");
     const checklist = state.checklist;
     const open =

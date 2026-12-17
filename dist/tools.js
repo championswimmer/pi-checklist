@@ -6,7 +6,7 @@ const DependsOn = Type.Optional(Type.Union([Type.String(), Type.Array(Type.Strin
 }));
 const META_VALUE_DESC = `string (≤${MAX_META_STRING_LENGTH} chars), number or boolean`;
 const MetaCreate = Type.Optional(Type.Record(Type.String(), Type.Union([Type.String(), Type.Number(), Type.Boolean()]), {
-    description: `Preview (enable with /checklist settings meta): flat key → ${META_VALUE_DESC}; at most ${MAX_META_KEYS} keys, keys ≤${MAX_META_KEY_LENGTH} chars. Example: { "agent": "impl-auth", "pr": 42 }`,
+    description: `Preview (enable with /checklist settings meta): flat key → ${META_VALUE_DESC}; at most ${MAX_META_KEYS} keys, keys ≤${MAX_META_KEY_LENGTH} chars. Example: { "agent": "impl-auth", "plan": "plans/auth.md", "pr": 42 }`,
 }));
 const MetaUpdate = Type.Optional(Type.Record(Type.String(), Type.Union([Type.String(), Type.Number(), Type.Boolean(), Type.Null()]), {
     description: `Preview (enable with /checklist settings meta): MERGED into the existing meta — listed keys are set (${META_VALUE_DESC}), unlisted keys stay, and "key": null deletes that key`,
