@@ -119,7 +119,7 @@ Subtasks (preview):
 
 Task meta (preview):
 
-- Free-form key/value facts on a task or subtask — e.g. `{ "agent": "impl-auth", "pr": 42 }` — so the agent (or another extension driving the same tools) can tag work. No namespaces, claims or special API: it is just a flat `meta` object.
+- Free-form key/value facts on a task or subtask — e.g. `{ "agent": "impl-auth", "plan": "plans/auth.md", "pr": 42 }` — so the agent (or another extension driving the same tools) can tag work or link a task to an expanded markdown plan file. No namespaces, claims or special API: it is just a flat `meta` object.
 - Enable with `/checklist settings meta` (off with `/checklist settings no-meta`), or use the **Task meta** toggle. The change applies immediately. While it is on, the system prompt tells the agent how to use meta.
 - **Create:** `checklist_create` tasks (and subtasks) accept `meta: { key: value }`.
 - **Update:** `checklist_update` entries (and subtask patches) take `meta`, which is **merged** into the existing meta — listed keys are set/overwritten, unlisted keys stay, and `key: null` deletes that key. Deleting the last key removes `meta`.

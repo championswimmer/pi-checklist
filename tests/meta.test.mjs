@@ -208,6 +208,7 @@ test("tool schemas expose meta (create: values only; update: null allowed)", () 
   const create = JSON.stringify(ChecklistCreateParams);
   const update = JSON.stringify(ChecklistUpdateParams);
   assert.ok(create.includes('"meta"') && update.includes('"meta"'));
+  assert.ok(create.includes("plans/auth.md"), "create meta example shows markdown plan path");
   assert.ok(!create.includes('"null"'), "create meta has no null values");
   assert.ok(update.includes('"null"'), "update meta allows null");
 });

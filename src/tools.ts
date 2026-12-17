@@ -29,7 +29,7 @@ const META_VALUE_DESC = `string (≤${MAX_META_STRING_LENGTH} chars), number or 
 /** Create-time meta: plain k:v facts. */
 const MetaCreate = Type.Optional(
   Type.Record(Type.String(), Type.Union([Type.String(), Type.Number(), Type.Boolean()]), {
-    description: `Preview (enable with /checklist settings meta): flat key → ${META_VALUE_DESC}; at most ${MAX_META_KEYS} keys, keys ≤${MAX_META_KEY_LENGTH} chars. Example: { "agent": "impl-auth", "pr": 42 }`,
+    description: `Preview (enable with /checklist settings meta): flat key → ${META_VALUE_DESC}; at most ${MAX_META_KEYS} keys, keys ≤${MAX_META_KEY_LENGTH} chars. Example: { "agent": "impl-auth", "plan": "plans/auth.md", "pr": 42 }`,
   }),
 );
 
